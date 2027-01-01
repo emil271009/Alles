@@ -1,0 +1,26 @@
+Aktueller Entwicklungs-Prompt für Fitti
+
+Entwickle und pflege die eigenständige, deutschsprachige Fitnessstudio-Webseite in Fitti/index.html. Die Anwendung besteht aus einer einzigen HTML-Datei mit eingebettetem CSS und JavaScript. Sie soll ohne Framework, externe Bibliotheken, CDN oder Backend direkt im Browser funktionieren.
+
+Lokale Nutzung ist verbindlich:
+- Fitti darf ausschließlich auf dem eigenen Gerät laufen. Öffne Fitti/index.html direkt im Browser über file://; localhost darf für lokale Entwicklung verwendet werden.
+- Veröffentliche, hoste oder lade die App nicht ins Internet hoch. Nutze keine externen Netzwerkverbindungen, Online-Dienste, APIs oder extern eingebundenen Ressourcen.
+- Die App blendet ihre Inhalte aus und zeigt einen Hinweis, wenn sie von einem nicht lokalen Host aufgerufen wird.
+
+Aktueller Stand:
+- Die Startseite heißt „Fitti“ und zeigt genau zwei Trainingsbereiche: „Oberkörper“ und „Beine“.
+- Zwischen den Bereichen kann über barrierearme Tabs gewechselt werden; Maus, Tab-Taste sowie Pfeil-, Home- und End-Tasten werden unterstützt.
+- Jeder Bereich enthält einen Trainingsplan mit den Übungen, Muskelgruppe beziehungsweise Gerät, Satz-/Wiederholungsangabe und Satzpause. Im Beinplan sind Bulgarian Split Squats für links und rechts separate, einzeln abhakenbare Einträge.
+- Jede Übung hat einen Infobutton. Er öffnet einen barrierearmen Dialog mit einer kurzen Ausführungserklärung. Vorhandene, vom Nutzer gelieferte Fotos liegen lokal in Fitti/images und sind direkt der passenden Übung zugeordnet: Beinpresse, Bizepscurls mit Kabelzug, Bulgarian Split Squats (für links und rechts dasselbe Bild), Latzug, Reverse Butterfly, Rückenstrecker, rumänisches Kreuzheben, Squats, Trizepsmaschine und Wadenheben. Bei Übungen ohne bereitgestelltes Bild bleibt ein Bildplatzhalter sichtbar; keine Bilder aus dem Internet verwenden.
+- Oberkörperplan in dieser Reihenfolge: Latzug (3 × 10), Reverse Butterfly (3 × 10), Trizepsmaschine (3 × 10), Bizepscurls mit Kabelzug (3 × 10), Rückenstrecker (3 × 10).
+- Beinplan in dieser Reihenfolge: Squats (3 × 8–10), Beinpresse (3 × 8), Bulgarian Split Squats links (2 × 6), Bulgarian Split Squats rechts (2 × 6), rumänisches Kreuzheben (3 × 8), Wadenheben (2 × 12).
+- Für alle Übungen wird dieselbe Satzpause von 90 Sekunden bis 2 Minuten angezeigt.
+- Übungen lassen sich für die aktuelle Sitzung abhaken; je Bereich werden Fortschrittsbalken und Zähler getrennt geführt und können zurückgesetzt werden.
+- Die Oberfläche ist responsiv, auf Deutsch und mit Hinweisen zu kontrollierter Ausführung und individueller Anpassung gestaltet.
+- Der Fortschritt wird nicht dauerhaft gespeichert und geht beim Neuladen verloren. Es gibt keine Konten, externen Dienste oder sonstigen weiteren Bereiche.
+
+Arbeitsauftrag:
+Setze die vom Nutzer gewünschten Änderungen an Fitti/index.html um. Bewahre den eigenständigen Offline-Betrieb, die gute Darstellung auf Mobilgeräten, die Tastaturbedienbarkeit und die klare deutschsprachige Oberfläche. Die Anzahl und Benennung der Trainingsbereiche soll nur geändert werden, wenn der Nutzer das ausdrücklich möchte. Ergänze keine weiteren Hauptbereiche.
+
+Pflegehinweis:
+Überarbeite diese Datei bei jeder Änderung an Fitti/index.html so, dass sie den aktuellen Funktionsumfang, die Oberfläche und die geltenden Entwicklungsanforderungen vollständig und zutreffend beschreibt. Dieser Text ist der aktuelle Prompt zur Weiterentwicklung des Programms.
